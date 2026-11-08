@@ -1,0 +1,12 @@
+---
+description: When to use SpecStream for live web data
+alwaysApply: false
+---
+
+Use the SpecStream tools when a task needs current facts from the web or a list of matching entities.
+
+- `search_web` answers a question from the live web, with the source URL for each value.
+- `read_pages` returns the main text of up to 20 URLs, including PDF, Word and Excel files.
+- `compile`, `quote_capacity_work` and the other Deep Search tools return every match as structured rows. Show the quote to the user and run nothing until they approve its maximum.
+
+Cite the source URL SpecStream returns for each value. Search first, then read the pages that matter.

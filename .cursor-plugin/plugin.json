@@ -1,0 +1,22 @@
+{
+  "name": "specstream",
+  "description": "SpecStream is the live web data engine for teams and agents. Search API, Extract API and Deep Search in Cursor: live web answers and structured rows, each value with its source URL.",
+  "version": "1.0.0",
+  "author": { "name": "SpecStream", "email": "support@specstream.ai" },
+  "homepage": "https://specstream.ai",
+  "repository": "https://github.com/specstream/specstream-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["web search", "search api", "extract", "web data", "mcp", "research", "structured data"],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "SPECSTREAM_API_KEY": {
+        "type": "string",
+        "title": "SpecStream API key",
+        "description": "Create a key at https://specstream.ai after sign-up. New accounts get $10 of credit, no card."
+      }
+    },
+    "required": ["SPECSTREAM_API_KEY"]
+  }
+}

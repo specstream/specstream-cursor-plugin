@@ -14,7 +14,7 @@
       "SPECSTREAM_API_KEY": {
         "type": "string",
         "title": "SpecStream API key",
-        "description": "Create a key at https://specstream.ai after sign-up. New accounts get $10 of credit, no card."
+        "description": "Create a key at https://specstream.ai after sign-up. New accounts get $2 of credit, no card."
       }
     },
     "required": ["SPECSTREAM_API_KEY"]

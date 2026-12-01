@@ -4,7 +4,7 @@ SpecStream is the live web data engine for teams and agents. This plugin connect
 
 ## Setup
 
-1. Sign up at https://specstream.ai (new accounts get $10 of credit, no card) and create an API key.
+1. Sign up at https://specstream.ai (new accounts get $2 of credit, no card) and create an API key.
 2. Install the plugin from the Cursor Marketplace, or run `/add-plugin specstream`.
 3. Set `SPECSTREAM_API_KEY` under Plugins, Configure.
 
